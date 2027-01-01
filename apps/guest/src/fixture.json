@@ -1,0 +1,42 @@
+{
+  "notice": "Demo estática. Os casos são exemplos. Nada foi detectado ao vivo.",
+  "account": { "id": "demo-brasil", "name": "Argus Demo Brasil" },
+  "units": [
+    { "id": "vias", "name": "Distrito Vias — Trânsito" },
+    { "id": "orla", "name": "Distrito Orla — Costa" }
+  ],
+  "cameras": [
+    { "id": "via-broad", "unitId": "vias", "name": "Via 101 Broad" },
+    { "id": "via-monterey", "unitId": "vias", "name": "Via 101 Monterey" },
+    { "id": "via-madonna", "unitId": "vias", "name": "Via 101 Madonna" },
+    { "id": "praia-key-west", "unitId": "orla", "name": "Praia Key West" },
+    { "id": "praia-myrtle", "unitId": "orla", "name": "Praia Myrtle Beach" },
+    { "id": "orla-ballina", "unitId": "orla", "name": "Orla Ballina" }
+  ],
+  "cases": [
+    {
+      "id": "case-open-broad",
+      "cameraId": "via-broad",
+      "state": "open",
+      "summary": "Exemplo: fila parada na faixa da direita. Quadro ilustrativo, sem detecção ao vivo."
+    },
+    {
+      "id": "case-confirmed-monterey",
+      "cameraId": "via-monterey",
+      "state": "confirmed",
+      "summary": "Exemplo: veículo parado no acostamento. Caso ilustrativo já marcado como confirmado."
+    },
+    {
+      "id": "case-dismissed-keywest",
+      "cameraId": "praia-key-west",
+      "state": "dismissed",
+      "summary": "Exemplo: movimento de banhistas. Caso ilustrativo descartado pelo operador fictício."
+    },
+    {
+      "id": "case-fp-ballina",
+      "cameraId": "orla-ballina",
+      "state": "false_positive",
+      "summary": "Exemplo: reflexo na água classificado como falso positivo. Sem evidência ao vivo."
+    }
+  ]
+}

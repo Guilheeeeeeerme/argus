@@ -11,7 +11,9 @@
   "scripts": {
     "build": "npm run build -w ./apps/admin && npm run build -w ./apps/triage",
     "lint": "npm run lint -w ./apps/admin && npm run lint -w ./apps/triage",
-    "test": "npm run test -w ./apps/triage"
+    "test": "npm run test -w ./apps/triage",
+    "test:guest": "npm run test -w ./apps/guest",
+    "build:guest": "npm run build -w ./apps/guest"
   },
   "devDependencies": {
     "@types/node": "^24.13.3",
