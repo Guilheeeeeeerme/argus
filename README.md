@@ -10,10 +10,9 @@ Multi-account vision platform (MVP): admin SSO host, near-realtime triage micro-
 
 | Application | URL |
 | --- | --- |
-| Admin (SSO host) | https://app.argus.ferredemo.dev |
-| Triage MFE | https://triage.argus.ferredemo.dev |
-| API | https://api.argus.ferredemo.dev |
-| Camera frames | Authenticated API `latest-frame` route backed by private R2 storage |
+| Guest demo | https://argus.gflab.dev |
+
+Static guest on Hostinger. No login, API, or live cameras. Retired `*.argus.ferredemo.dev` hosts stay offline.
 
 ## Technical docs (GitHub Pages)
 
@@ -65,4 +64,4 @@ cp .env.example .env.local.docker && cp .env.local.docker .env   # Compose Postg
 
 ## Deployment
 
-Push to `main` → **Deploy (Dokploy)** builds GHCR images and deploys the API/workers; **Pages (SPA)** publishes admin/triage independently. Production database remains Supabase Postgres, schema `argus`. Details: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+The guest is published by the operator onto Hostinger Caddy. `deploy.yml` and `pages.yml` do not deploy Dokploy or Pages. Details: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).

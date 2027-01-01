@@ -8,12 +8,9 @@ Agent behavioral rules (including RTK): see [AGENTS.md](./AGENTS.md). UI: [STYLE
 
 | App | URL |
 | --- | --- |
-| Admin | https://app.argus.ferredemo.dev |
-| Triage | https://triage.argus.ferredemo.dev |
-| API | https://api.argus.ferredemo.dev |
-| Frames | Authenticated API camera `latest-frame` route; private R2 objects |
+| Guest | https://argus.gflab.dev |
 
-Production deploys use this repo's **Deploy (Dokploy)** workflow (GitHub Actions → GHCR → Dokploy, `deploy/compose.prod.yml`) and **Pages (SPA)** workflow for admin/triage. Infra owns shared host operations. Production Postgres remains on the existing Supabase database (schema `argus`, runtime role `argus_app`). The `migrate` one-shot runs Alembic with `ADMIN_DATABASE_URL` before dependent services start. Local Compose uses its own Docker Postgres. See [docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md) and [deploy/README.md](./deploy/README.md).
+The public guest is a static demo on Hostinger Caddy. No login, API, database, or live cameras. Retired hosts `*.argus.ferredemo.dev` stay offline. See [docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md) and [deploy/README.md](./deploy/README.md).
 
 ## Layout
 
