@@ -60,7 +60,7 @@ cp .env.example .env.local.docker && cp .env.local.docker .env   # Compose Postg
 
 - Agent map: [`CLAUDE.md`](CLAUDE.md) · [`AGENTS.md`](AGENTS.md) · [`STYLE_GUIDE.md`](STYLE_GUIDE.md)
 - Spec: [`docs/SPEC.md`](docs/SPEC.md)
-- Production deploy: app-owned GitHub Actions → GHCR → Dokploy; SPAs on Cloudflare Pages (see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md))
+- Production guest: static files on Hostinger Caddy at `https://argus.gflab.dev` (see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md))
 
 ## Deployment
 
